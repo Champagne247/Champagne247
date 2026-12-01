@@ -4,7 +4,7 @@ window.MAP_DATA = {
     "name": "M.A.P. Master Life Data",
     "description": "Single source of truth for My Life, My Mission and My M.A.P.",
     "canonicalBase": "https://champagne247.github.io/Champagne247",
-    "updatedAt": "2026-11-16T13:47:40-06:00",
+    "updatedAt": "2026-12-01T09:00:00-05:00",
     "socialReview": {
       "reviewedAt": "2026-11-07",
       "retrievalWindow": "2019-01-01 through 2026-11-07",
@@ -90,6 +90,49 @@ window.MAP_DATA = {
     }
   },
   "entries": [
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
+      "id": "anniversary-gratitude-full-circle-20261201",
+      "authorId": "christopher-champagne",
+      "title": "Ten years together. A life worth appreciating.",
+      "story": "Celebrating our tenth wedding anniversary with Kat has brought so many childhood memories back. My grandmother gave us opportunities to travel, and my parents did so much for me. The older I get, the more I appreciate everything they gave me and the blessed life I’ve lived.\n\nEven breakfast became part of that realization: trying new flavors, enjoying them, and appreciating the moment together. Things I took for granted as a kid mean so much more now.\n\nI’m happy. I’m grateful. I finally feel like I’m really living. Full circle, bro.\n\nThis is what My Life • My Mission • My M.A.P. is for: documenting life as it happens, mapping where we want to go, and inviting others to follow the journey.",
+      "status": "now",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-01T09:00:00-05:00",
+      "updatedAt": "2026-12-01T09:00:00-05:00",
+      "eventAt": "2026-12-01T09:00:00-05:00",
+      "datetime": "2026-12-01T09:00:00-05:00",
+      "datePrecision": "day",
+      "displayDate": "December 2026 · Ten-year anniversary",
+      "primaryCategory": "family",
+      "categories": [
+        "family",
+        "travel"
+      ],
+      "locations": [],
+      "projects": [
+        "My Life M.A.P."
+      ],
+      "media": [],
+      "hashtags": [
+        "MyLife",
+        "MyMAP",
+        "Grateful"
+      ],
+      "links": [],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ]
+    },
     {
       "schemaVersion": "1.0.0",
       "type": "life-entry",
