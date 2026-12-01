@@ -115,7 +115,63 @@ window.MAP_DATA = {
       "projects": [
         "My Life M.A.P."
       ],
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/anniversary-2026/together-on-the-road.webp",
+          "alt": "Chris and Kat sharing a smile on the road",
+          "caption": "Chris and Kat sharing a smile on the road",
+          "provenance": {
+            "kind": "original",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · shared with permission"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/anniversary-2026/airport-together.webp",
+          "alt": "Chris and Kat together at the airport",
+          "caption": "Chris and Kat together at the airport",
+          "provenance": {
+            "kind": "original",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · shared with permission"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/anniversary-2026/flight.webp",
+          "alt": "Kat seated aboard the flight",
+          "caption": "Kat seated aboard the flight",
+          "provenance": {
+            "kind": "original",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · shared with permission"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/anniversary-2026/ocean-breakfast.webp",
+          "alt": "Breakfast with Kat overlooking the ocean",
+          "caption": "Breakfast with Kat overlooking the ocean",
+          "provenance": {
+            "kind": "original",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · shared with permission"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/anniversary-2026/dinner.webp",
+          "alt": "Chris at dinner during the anniversary trip",
+          "caption": "Chris at dinner during the anniversary trip",
+          "provenance": {
+            "kind": "original",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · shared with permission"
+          }
+        }
+      ],
       "hashtags": [
         "MyLife",
         "MyMAP",
