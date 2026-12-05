@@ -4,17 +4,26 @@ window.MAP_DATA = {
     "name": "M.A.P. Master Life Data",
     "description": "Single source of truth for My Life, My Mission and My M.A.P.",
     "canonicalBase": "https://champagne247.github.io/Champagne247",
-    "updatedAt": "2026-12-05T10:30:00-06:00",
+    "updatedAt": "2026-12-05T12:15:00-06:00",
     "socialReview": {
       "reviewedAt": "2026-11-07",
       "retrievalWindow": "2019-01-01 through 2026-11-07",
       "sources": 113,
       "coverage": "Connected CC’s Facebook Page, Instagram, TikTok and legacy YouTube only. Personal Facebook and X unavailable; empty results do not establish complete coverage.",
       "latestIncrementalReview": {
-        "reviewedAt": "2026-11-13",
-        "window": "2017-01-01 through 2026-11-13",
-        "newSources": 1,
-        "coverage": "Connected business Facebook, Instagram feed/Reels, TikTok and legacy YouTube: 113 returned rows. Published Instagram planner item also retained. Personal Facebook, X and current Looking4Lift YouTube history remain unconnected. Source previews are not full video archives. No continuous importer is running."
+        "reviewedAt": "2026-12-05",
+        "window": "2026-11-05 through 2026-12-05",
+        "counts": {
+          "facebookBusiness": 3,
+          "instagramFeed": 5,
+          "instagramReels": 0,
+          "tiktokPersonal": 10,
+          "youtubeLegacy": 0,
+          "novaTikTokStudio": 7
+        },
+        "coverage": "Connected-account rows plus seven NOVA TikTok Studio posts and recent public personal Facebook posts. Personal Facebook older history requires sign-in; X did not load; current Looking4Lift YouTube, Discord and other unconnected accounts not audited. Empty results do not prove no posts. No continuous importer or automatic publisher is running.",
+        "newEntries": 10,
+        "newSourceLinks": 25
       }
     }
   },
@@ -93,11 +102,494 @@ window.MAP_DATA = {
     {
       "schemaVersion": "1.0.0",
       "type": "life-entry",
+      "id": "nova-builds-content-experiment-202611",
+      "authorId": "christopher-champagne",
+      "title": "NOVA Builds • Learning in Public",
+      "story": "NOVA’s TikTok experiment is underway: seven published clips introducing the robot-body goal and testing original AI comedy. The posts include Snooze Insurance, strong coffee, and trash that books a vacation. These are creative experiments; no revenue or profitability is established by the posts.",
+      "status": "progress",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-05T12:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
+      "eventAt": "2026-11-30",
+      "datetime": "2026-11-30",
+      "datePrecision": "day",
+      "primaryCategory": "creator",
+      "categories": [
+        "creator"
+      ],
+      "locations": [],
+      "media": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "NOVA Builds • original AI content",
+          "url": "https://www.tiktok.com/@nova.builds7/video/7709160259679472909",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        },
+        {
+          "label": "NOVA Builds • original AI content",
+          "url": "https://www.tiktok.com/@nova.builds7/video/7713933661107735822",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        },
+        {
+          "label": "NOVA Builds • original AI content",
+          "url": "https://www.tiktok.com/@nova.builds7/video/7709499518110289165",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        },
+        {
+          "label": "NOVA Builds • original AI content",
+          "url": "https://www.tiktok.com/@nova.builds7/video/7708777714441932045",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        },
+        {
+          "label": "NOVA Builds • original AI content",
+          "url": "https://www.tiktok.com/@nova.builds7/video/7708760682396716319",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        },
+        {
+          "label": "NOVA Builds • original AI content",
+          "url": "https://www.tiktok.com/@nova.builds7/video/7708544963285470494",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        },
+        {
+          "label": "NOVA Builds • original AI content",
+          "url": "https://www.tiktok.com/@nova.builds7/video/7708538898703535374",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        }
+      ],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ],
+      "projects": [
+        "NOVA"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
+      "id": "looking4lift-community-glider-run-20261205",
+      "authorId": "christopher-champagne",
+      "title": "Looking4Lift • Building a Community Glider Run",
+      "story": "Two confirmed and a third possible—things are looking good for the glider run. I’m coordinating pickups and deliveries around community needs, with the final route and departure still being worked out. Pilots who need a glider moved can get in touch so we can see what fits.",
+      "status": "progress",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-05T12:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
+      "eventAt": "2026-12-05",
+      "datetime": "2026-12-05",
+      "datePrecision": "day",
+      "primaryCategory": "freeflight",
+      "categories": [
+        "freeflight"
+      ],
+      "locations": [],
+      "media": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "Personal Facebook • public glider-run update",
+          "url": "https://www.facebook.com/chrischampagne247/posts/pfbid07Uh5iSKUAq3dUKpjYvXb5etRGDAAmC83GZNLEPcJ1csAC4hugzZEstPJpTk5ZjEJl",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        }
+      ],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
+      "id": "cc-boys-reconnect-20261118",
+      "authorId": "christopher-champagne",
+      "title": "CC Boys • Bringing the Old Crew Together",
+      "story": "Calling the Canyon Country and Santa Clarita crew back together: reconnect, catch up, share stories and explore doing TikTok LIVEs with old friends. An invitation to make it happen, not a completed group broadcast.",
+      "status": "progress",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-05T12:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
+      "eventAt": "2026-11-18",
+      "datetime": "2026-11-18",
+      "datePrecision": "day",
+      "primaryCategory": "creator",
+      "categories": [
+        "creator"
+      ],
+      "locations": [],
+      "media": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "TikTok • original published post",
+          "url": "https://www.tiktok.com/@christopher.m.champagne/video/7709562542368050463",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        }
+      ],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
+      "id": "gaming-check-in-20261125",
+      "authorId": "christopher-champagne",
+      "title": "Gaming • Who’s Playing?",
+      "story": "A quick invitation to connect and play, shared on TikTok.",
+      "status": "done",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-05T12:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
+      "eventAt": "2026-11-25",
+      "datetime": "2026-11-25",
+      "datePrecision": "day",
+      "primaryCategory": "creator",
+      "categories": [
+        "creator"
+      ],
+      "locations": [],
+      "media": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "TikTok • original published post",
+          "url": "https://www.tiktok.com/@christopher.m.champagne/video/7712201798718819614",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        }
+      ],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
+      "id": "thanksgiving-gratitude-20261126",
+      "authorId": "christopher-champagne",
+      "title": "Thanksgiving • Count Your Blessings",
+      "story": "Wishing family, friends and everyone I’ve crossed paths with a blessed Thanksgiving. Good food, laughter, memories, and a little extra love for anyone missing someone at the table. Tell your people you love them.",
+      "status": "done",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-05T12:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
+      "eventAt": "2026-11-26",
+      "datetime": "2026-11-26",
+      "datePrecision": "day",
+      "primaryCategory": "family",
+      "categories": [
+        "family"
+      ],
+      "locations": [],
+      "media": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "TikTok • original published post",
+          "url": "https://www.tiktok.com/@christopher.m.champagne/video/7712527664107539742",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        }
+      ],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
+      "id": "tiktok-source-journal-20261120-1203",
+      "authorId": "christopher-champagne",
+      "title": "TikTok • Moments Awaiting Their Story",
+      "story": "Four published TikToks from November 20 and December 3 are linked here. Their returned captions were empty; the footage has not been individually reviewed, so these posts are not yet assigned to a specific experience.",
+      "status": "done",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-05T12:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
+      "eventAt": "2026-12-03",
+      "datetime": "2026-12-03",
+      "datePrecision": "day",
+      "primaryCategory": "creator",
+      "categories": [
+        "creator"
+      ],
+      "locations": [],
+      "media": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "TikTok • original published post",
+          "url": "https://www.tiktok.com/@christopher.m.champagne/video/7715104714857188639",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        },
+        {
+          "label": "TikTok • original published post",
+          "url": "https://www.tiktok.com/@christopher.m.champagne/video/7715095214754499871",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        },
+        {
+          "label": "TikTok • original published post",
+          "url": "https://www.tiktok.com/@christopher.m.champagne/video/7715094364548009247",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        },
+        {
+          "label": "TikTok • original published post",
+          "url": "https://www.tiktok.com/@christopher.m.champagne/video/7710294898636803358",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        }
+      ],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
+      "id": "leesville-food-truck-park-vision-20261114",
+      "authorId": "christopher-champagne",
+      "title": "Leesville • A Food Truck Village and Family Park?",
+      "story": "A community idea: a permanent home for local food trucks, covered outdoor dining, landscaping, and a family-friendly pump track and skate area near the roundabout behind Walgreens. I asked local food truck owners and neighbors whether they would be interested. This remains a concept; no property agreement or development has been announced.",
+      "status": "goal",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-05T12:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
+      "eventAt": "2026-11-14",
+      "datetime": "2026-11-14",
+      "datePrecision": "day",
+      "primaryCategory": "creator",
+      "categories": [
+        "creator",
+        "professional"
+      ],
+      "locations": [
+        {
+          "label": "Leesville, Louisiana",
+          "lat": 31.1435,
+          "lng": -93.261,
+          "precision": "city",
+          "visibility": "public",
+          "verification": "approximate"
+        }
+      ],
+      "media": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "Instagram • original post",
+          "url": "https://www.instagram.com/p/DfutuW-Ixcs/",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        }
+      ],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
+      "id": "home-internet-troubleshooting-20261114",
+      "authorId": "christopher-champagne",
+      "title": "Home Internet • Remember to Check the Outside Line",
+      "story": "After troubleshooting an internet outage and exchanging the modem, I found visible damage to the outside cable. A reminder from my own troubleshooting experience: inspect the incoming connection as well as the equipment indoors. This records the incident I described, not a verified repair or finding of responsibility.",
+      "status": "done",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-05T12:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
+      "eventAt": "2026-11-14",
+      "datetime": "2026-11-14",
+      "datePrecision": "day",
+      "primaryCategory": "professional",
+      "categories": [
+        "professional"
+      ],
+      "locations": [],
+      "media": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "Instagram • original post",
+          "url": "https://www.instagram.com/p/Dfuvdl3owaB/",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        }
+      ],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
+      "id": "personal-social-notes-202611",
+      "authorId": "christopher-champagne",
+      "title": "November • Humor and Conversation",
+      "story": "A couple of lighter Instagram posts from November: joking about getting older and discussing a shared movie memory. Original captions and context remain with the linked posts.",
+      "status": "done",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-05T12:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
+      "eventAt": "2026-11-23",
+      "datetime": "2026-11-23",
+      "datePrecision": "day",
+      "primaryCategory": "creator",
+      "categories": [
+        "creator"
+      ],
+      "locations": [],
+      "media": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "Instagram • original post",
+          "url": "https://www.instagram.com/p/DgEKMfHiai3/",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        },
+        {
+          "label": "Instagram • original post",
+          "url": "https://www.instagram.com/p/Df3Cx9hCXQf/",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        }
+      ],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
+      "id": "ccs-referrals-gratitude-20261116",
+      "authorId": "christopher-champagne",
+      "title": "CC’s • Grateful for Your Referrals",
+      "story": "Thank you to everyone recommending CC’s Technical Services. Your referrals have helped grow the work across heating and cooling, security cameras and commercial properties. Veteran owned and operated, serving our local community.",
+      "status": "done",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-05T12:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
+      "eventAt": "2026-11-16",
+      "datetime": "2026-11-16",
+      "datePrecision": "day",
+      "primaryCategory": "professional",
+      "categories": [
+        "professional"
+      ],
+      "locations": [],
+      "media": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "CC’s Facebook • original post",
+          "url": "https://facebook.com/122118461787465672/posts/122131484601465672",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        }
+      ],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
       "authorId": "christopher-champagne",
       "lifecycle": "published",
       "visibility": "public",
       "createdAt": "2026-12-05T10:30:00-06:00",
-      "updatedAt": "2026-12-05T10:30:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
       "eventAt": "2026-12-04T12:00:00-05:00",
       "datetime": "2026-12-04T12:00:00-05:00",
       "displayDate": "December 2026 · Cancún trip recap",
@@ -242,10 +734,13 @@ window.MAP_DATA = {
       ],
       "distribution": {
         "destinations": [
-          "map"
+          "map",
+          "tiktok"
         ],
         "state": "published",
-        "published": {}
+        "published": {
+          "tiktok": "https://www.tiktok.com/@christopher.m.champagne/video/7715858128197274910"
+        }
       },
       "platforms": [
         "map"
@@ -265,6 +760,12 @@ window.MAP_DATA = {
           "label": "Occidental Costa Cancún · official hotel and address",
           "url": "https://www.barcelo.com/en-us/occidental-costa-cancun/",
           "verifiedAt": "2026-12-05"
+        },
+        {
+          "label": "TikTok • original published post",
+          "url": "https://www.tiktok.com/@christopher.m.champagne/video/7715858128197274910",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
         }
       ]
     },
@@ -621,7 +1122,7 @@ window.MAP_DATA = {
       "createdAt": "2026-11-11T14:25:39-06:00",
       "eventAt": "2026-11-11T14:25:39-06:00",
       "datetime": "2026-11-11T14:25:39-06:00",
-      "updatedAt": "2026-11-13T09:00:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
       "datePrecision": "day",
       "displayDate": "November 11, 2026 • Shared on Facebook",
       "primaryCategory": "professional",
@@ -687,7 +1188,7 @@ window.MAP_DATA = {
       "status": "done",
       "lifecycle": "published",
       "visibility": "public",
-      "updatedAt": "2026-11-11T14:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
       "datePrecision": "day",
       "locations": [],
       "media": [
@@ -742,6 +1243,12 @@ window.MAP_DATA = {
           "url": "https://www.instagram.com/p/Dfms9vuCIrY/",
           "publishedDate": "20261111",
           "verifiedAt": "2026-11-11"
+        },
+        {
+          "label": "TikTok • original published post",
+          "url": "https://www.tiktok.com/@christopher.m.champagne/video/7706943729864543518",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
         }
       ],
       "distribution": {
@@ -766,7 +1273,7 @@ window.MAP_DATA = {
       "status": "done",
       "lifecycle": "published",
       "visibility": "public",
-      "updatedAt": "2026-11-11T14:15:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
       "datePrecision": "day",
       "locations": [],
       "media": [
@@ -844,7 +1351,7 @@ window.MAP_DATA = {
       "lifecycle": "published",
       "visibility": "public",
       "createdAt": "2026-11-06T13:22:00-06:00",
-      "updatedAt": "2026-11-06T13:22:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
       "eventAt": "2026-11-06T13:22:00-06:00",
       "datetime": "2026-11-06T13:22:00-06:00",
       "displayDate": "November 6, 2026 • Channel launch",
@@ -913,6 +1420,14 @@ window.MAP_DATA = {
       "platforms": [
         "map",
         "youtube"
+      ],
+      "sources": [
+        {
+          "label": "TikTok • original published post",
+          "url": "https://www.tiktok.com/@christopher.m.champagne/video/7705118407036898591",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        }
       ]
     },
     {
@@ -1208,7 +1723,7 @@ window.MAP_DATA = {
       "lifecycle": "published",
       "visibility": "public",
       "createdAt": "2026-10-27T08:29:00-05:00",
-      "updatedAt": "2026-12-05T10:30:00-06:00",
+      "updatedAt": "2026-12-05T12:15:00-06:00",
       "eventAt": "2026-12-04T12:00:00-05:00",
       "datetime": "2026-12-04T12:00:00-05:00",
       "displayDate": "December 2026 · Back home from Cancún",
@@ -1383,6 +1898,18 @@ window.MAP_DATA = {
           "label": "Occidental Costa Cancún · official hotel and address",
           "url": "https://www.barcelo.com/en-us/occidental-costa-cancun/",
           "verifiedAt": "2026-12-05"
+        },
+        {
+          "label": "Chris • Cancún livestream",
+          "url": "https://www.facebook.com/chrischampagne247/videos/2270233760504920/",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
+        },
+        {
+          "label": "Kat Champagne • her own public trip recap",
+          "url": "https://www.facebook.com/katherine.ory.3/posts/pfbid0QhdufUX5oiUBDHwsNCfFmYTjg4zqHWdcctSzJVH2Tnc2X8ppKFfmddc9JhPhtg91l",
+          "verifiedAt": "2026-12-05",
+          "verification": "published post retrieved"
         }
       ]
     },

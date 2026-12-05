@@ -1,0 +1,144 @@
+{
+  "reviewedAt": "2026-12-05T12:15:00-06:00",
+  "window": "2026-11-05 through 2026-12-05",
+  "coverage": {
+    "reviewedAt": "2026-12-05",
+    "window": "2026-11-05 through 2026-12-05",
+    "counts": {
+      "facebookBusiness": 3,
+      "instagramFeed": 5,
+      "instagramReels": 0,
+      "tiktokPersonal": 10,
+      "youtubeLegacy": 0,
+      "novaTikTokStudio": 7
+    },
+    "coverage": "Connected-account rows plus seven NOVA TikTok Studio posts and recent public personal Facebook posts. Personal Facebook older history requires sign-in; X did not load; current Looking4Lift YouTube, Discord and other unconnected accounts not audited. Empty results do not prove no posts. No continuous importer or automatic publisher is running.",
+    "newEntries": 10,
+    "newSourceLinks": 25
+  },
+  "addedEntries": [
+    "ccs-referrals-gratitude-20261116",
+    "personal-social-notes-202611",
+    "home-internet-troubleshooting-20261114",
+    "leesville-food-truck-park-vision-20261114",
+    "tiktok-source-journal-20261120-1203",
+    "thanksgiving-gratitude-20261126",
+    "gaming-check-in-20261125",
+    "cc-boys-reconnect-20261118",
+    "looking4lift-community-glider-run-20261205",
+    "nova-builds-content-experiment-202611"
+  ],
+  "linkedSources": [
+    {
+      "entryId": "ccs-referrals-gratitude-20261116",
+      "url": "https://facebook.com/122118461787465672/posts/122131484601465672"
+    },
+    {
+      "entryId": "personal-social-notes-202611",
+      "url": "https://www.instagram.com/p/DgEKMfHiai3/"
+    },
+    {
+      "entryId": "personal-social-notes-202611",
+      "url": "https://www.instagram.com/p/Df3Cx9hCXQf/"
+    },
+    {
+      "entryId": "home-internet-troubleshooting-20261114",
+      "url": "https://www.instagram.com/p/Dfuvdl3owaB/"
+    },
+    {
+      "entryId": "leesville-food-truck-park-vision-20261114",
+      "url": "https://www.instagram.com/p/DfutuW-Ixcs/"
+    },
+    {
+      "entryId": "cancun-experienced-20261205",
+      "url": "https://www.tiktok.com/@christopher.m.champagne/video/7715858128197274910"
+    },
+    {
+      "entryId": "tiktok-source-journal-20261120-1203",
+      "url": "https://www.tiktok.com/@christopher.m.champagne/video/7715104714857188639"
+    },
+    {
+      "entryId": "tiktok-source-journal-20261120-1203",
+      "url": "https://www.tiktok.com/@christopher.m.champagne/video/7715095214754499871"
+    },
+    {
+      "entryId": "tiktok-source-journal-20261120-1203",
+      "url": "https://www.tiktok.com/@christopher.m.champagne/video/7715094364548009247"
+    },
+    {
+      "entryId": "thanksgiving-gratitude-20261126",
+      "url": "https://www.tiktok.com/@christopher.m.champagne/video/7712527664107539742"
+    },
+    {
+      "entryId": "gaming-check-in-20261125",
+      "url": "https://www.tiktok.com/@christopher.m.champagne/video/7712201798718819614"
+    },
+    {
+      "entryId": "tiktok-source-journal-20261120-1203",
+      "url": "https://www.tiktok.com/@christopher.m.champagne/video/7710294898636803358"
+    },
+    {
+      "entryId": "cc-boys-reconnect-20261118",
+      "url": "https://www.tiktok.com/@christopher.m.champagne/video/7709562542368050463"
+    },
+    {
+      "entryId": "looking4lift-family-legacy-instagram-20261111",
+      "url": "https://www.tiktok.com/@christopher.m.champagne/video/7706943729864543518"
+    },
+    {
+      "entryId": "looking4lift-youtube-launch-2026",
+      "url": "https://www.tiktok.com/@christopher.m.champagne/video/7705118407036898591"
+    },
+    {
+      "entryId": "looking4lift-community-glider-run-20261205",
+      "url": "https://www.facebook.com/chrischampagne247/posts/pfbid07Uh5iSKUAq3dUKpjYvXb5etRGDAAmC83GZNLEPcJ1csAC4hugzZEstPJpTk5ZjEJl"
+    },
+    {
+      "entryId": "kat-cancun-getaway-2026",
+      "url": "https://www.facebook.com/chrischampagne247/videos/2270233760504920/"
+    },
+    {
+      "entryId": "kat-cancun-getaway-2026",
+      "url": "https://www.facebook.com/katherine.ory.3/posts/pfbid0QhdufUX5oiUBDHwsNCfFmYTjg4zqHWdcctSzJVH2Tnc2X8ppKFfmddc9JhPhtg91l"
+    },
+    {
+      "entryId": "nova-builds-content-experiment-202611",
+      "url": "https://www.tiktok.com/@nova.builds7/video/7709160259679472909"
+    },
+    {
+      "entryId": "nova-builds-content-experiment-202611",
+      "url": "https://www.tiktok.com/@nova.builds7/video/7713933661107735822"
+    },
+    {
+      "entryId": "nova-builds-content-experiment-202611",
+      "url": "https://www.tiktok.com/@nova.builds7/video/7709499518110289165"
+    },
+    {
+      "entryId": "nova-builds-content-experiment-202611",
+      "url": "https://www.tiktok.com/@nova.builds7/video/7708777714441932045"
+    },
+    {
+      "entryId": "nova-builds-content-experiment-202611",
+      "url": "https://www.tiktok.com/@nova.builds7/video/7708760682396716319"
+    },
+    {
+      "entryId": "nova-builds-content-experiment-202611",
+      "url": "https://www.tiktok.com/@nova.builds7/video/7708544963285470494"
+    },
+    {
+      "entryId": "nova-builds-content-experiment-202611",
+      "url": "https://www.tiktok.com/@nova.builds7/video/7708538898703535374"
+    }
+  ],
+  "unclassifiedSources": [
+    "https://www.tiktok.com/@christopher.m.champagne/video/7715104714857188639",
+    "https://www.tiktok.com/@christopher.m.champagne/video/7715095214754499871",
+    "https://www.tiktok.com/@christopher.m.champagne/video/7715094364548009247",
+    "https://www.tiktok.com/@christopher.m.champagne/video/7710294898636803358"
+  ],
+  "mediaNeeded": [
+    "Original files for the four captionless TikToks, or their story/context",
+    "Original Cancún / Isla Mujeres clips for additional edits; existing trip gallery remains intact"
+  ],
+  "publishingState": "Existing composer offers caption preparation and native share. Secure direct publishing and owner controls remain unimplemented."
+}
