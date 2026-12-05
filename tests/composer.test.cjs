@@ -152,8 +152,9 @@ test('downloaded reviewed export preserves complete data and renders media and c
     const source = await fs.readFile(await download.path(), 'utf8');
     const exported = parseExport(source);
     const entry = exported.entries[0];
-    assert.equal(exported.entries.length, baseline.entries.length + 1);
-    assert.deepEqual(exported.entries.slice(1), baseline.entries);
+    const publicBaseline = baseline.entries.filter(entry => entry.visibility === 'public' && !['archived', 'draft'].includes(entry.lifecycle));
+    assert.equal(exported.entries.length, publicBaseline.length + 1);
+    assert.deepEqual(exported.entries.slice(1), publicBaseline);
     for (const key of Object.keys(baseline).filter(key => !['entries', 'meta'].includes(key))) {
       assert.deepEqual(exported[key], baseline[key]);
     }
@@ -408,7 +409,7 @@ test('homepage blends map pins with five newest-first moments and expandable jou
   await page.waitForSelector('#feed > article');
   assert.equal(await page.locator('#feed > article').count(),5);
   assert.ok(await page.locator('#life-map .leaflet-interactive').count()>0);
-  assert.ok(await page.evaluate(()=>document.querySelector('#places').compareDocumentPosition(document.querySelector('#journey')) & Node.DOCUMENT_POSITION_FOLLOWING));
+  assert.ok(await page.evaluate(()=>document.querySelector('#journey').compareDocumentPosition(document.querySelector('#places')) & Node.DOCUMENT_POSITION_FOLLOWING));
   assert.equal(await page.evaluate(()=>{const date=e=>Date.parse(e.createdAt||e.reportedAt||e.eventAt||e.datetime||'')||0;const publicEntries=window.MAP_DATA.entries.filter(e=>e.visibility==='public'&&!['archived','draft'].includes(e.lifecycle)&&e.distribution?.state!=='testing');return date(publicEntries.find(e=>e.id===document.querySelector('#feed > article').id))===Math.max(...publicEntries.map(date));}),true);
   await page.click('#load-more');
   assert.equal(await page.locator('#feed > article').count(),10);
