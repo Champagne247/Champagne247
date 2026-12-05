@@ -12,9 +12,9 @@
       "youtubeLegacy": 0,
       "novaTikTokStudio": 7
     },
-    "coverage": "Connected-account rows plus seven NOVA TikTok Studio posts and recent public personal Facebook posts. Personal Facebook older history requires sign-in; X did not load; current Looking4Lift YouTube, Discord and other unconnected accounts not audited. Empty results do not prove no posts. No continuous importer or automatic publisher is running.",
+    "coverage": "Connected-account rows plus seven NOVA TikTok Studio posts and recent public personal Facebook posts. Personal Facebook older history requires sign-in; X did not load; current Looking4Lift YouTube inspected with two visible Shorts linked; Discord and other unconnected accounts not audited. Empty results do not prove no posts. No continuous importer or automatic publisher is running.",
     "newEntries": 10,
-    "newSourceLinks": 25
+    "newSourceLinks": 26
   },
   "addedEntries": [
     "ccs-referrals-gratitude-20261116",
@@ -128,6 +128,10 @@
     {
       "entryId": "nova-builds-content-experiment-202611",
       "url": "https://www.tiktok.com/@nova.builds7/video/7708538898703535374"
+    },
+    {
+      "entryId": "looking4lift-family-legacy-instagram-20261111",
+      "url": "https://www.youtube.com/shorts/op9RLuphZpk"
     }
   ],
   "unclassifiedSources": [
@@ -140,5 +144,15 @@
     "Original files for the four captionless TikToks, or their story/context",
     "Original Cancún / Isla Mujeres clips for additional edits; existing trip gallery remains intact"
   ],
-  "publishingState": "Existing composer offers caption preparation and native share. Secure direct publishing and owner controls remain unimplemented."
+  "publishingState": "Existing composer offers caption preparation and native share. Secure direct publishing and owner controls remain unimplemented.",
+  "currentYouTube": {
+    "verifiedAt": "2026-12-05",
+    "handle": "@Looking4Lift-247",
+    "visibleUploads": 2,
+    "urls": [
+      "https://www.youtube.com/shorts/op9RLuphZpk",
+      "https://www.youtube.com/shorts/N8nrGqnhRsA"
+    ],
+    "coverage": "Channel currently shows two Shorts; both linked to existing stories. Upload dates not inspected."
+  }
 }

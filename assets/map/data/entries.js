@@ -21,9 +21,9 @@ window.MAP_DATA = {
           "youtubeLegacy": 0,
           "novaTikTokStudio": 7
         },
-        "coverage": "Connected-account rows plus seven NOVA TikTok Studio posts and recent public personal Facebook posts. Personal Facebook older history requires sign-in; X did not load; current Looking4Lift YouTube, Discord and other unconnected accounts not audited. Empty results do not prove no posts. No continuous importer or automatic publisher is running.",
+        "coverage": "Connected-account rows plus seven NOVA TikTok Studio posts and recent public personal Facebook posts. Personal Facebook older history requires sign-in; X did not load; current Looking4Lift YouTube inspected with two visible Shorts linked; Discord and other unconnected accounts not audited. Empty results do not prove no posts. No continuous importer or automatic publisher is running.",
         "newEntries": 10,
-        "newSourceLinks": 25
+        "newSourceLinks": 26
       }
     }
   },
@@ -1249,6 +1249,11 @@ window.MAP_DATA = {
           "url": "https://www.tiktok.com/@christopher.m.champagne/video/7706943729864543518",
           "verifiedAt": "2026-12-05",
           "verification": "published post retrieved"
+        },
+        {
+          "label": "Looking4Lift • Pops’ Sylmar flying legacy Short",
+          "url": "https://www.youtube.com/shorts/op9RLuphZpk",
+          "verifiedAt": "2026-12-05"
         }
       ],
       "distribution": {
