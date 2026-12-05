@@ -5,7 +5,8 @@
   const existing = new Set(d.entries.map(e => e.id));
   const added = new Set();
   for (const [date,id,title,story,status,primaryCategory,categories] of rows) {
-    if (existing.has(id)) continue;
+    // Retired duplicate: the completed trip lives at family-holiday-cruise-2026.
+    if (id === "family-cruise-planning-2026" || existing.has(id)) continue;
     added.add(id);
     const at = date + "T12:00:00-05:00";
     d.entries.push({schemaVersion:"1.0.0",type:"life-entry",id,authorId:"christopher-champagne",title,story,status,lifecycle:"published",visibility:"public",createdAt:at,updatedAt:"2026-10-26T12:00:00-05:00",eventAt:at,datetime:at,displayDate:date,primaryCategory,categories,locations:[],media:[],hashtags:["MyLife","MyMAP"],links:[],distribution:{destinations:["map"],state:"published",published:{}},platforms:["map"]});
