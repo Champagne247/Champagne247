@@ -199,6 +199,10 @@ test('downloaded reviewed export preserves complete data and renders media and c
     await page.click('#lightbox-close');
     for (const category of categories) {
       await page.click(`[data-filter=${category}]`);
+      // A growing feed may place this fixture beyond its initial five cards.
+      while (!(await page.locator(`#${entry.id}`).count()) && await page.locator('#load-more').isVisible()) {
+        await page.click('#load-more');
+      }
       assert.equal(await page.locator(`#${entry.id}`).count(), 1);
     }
     const loaded = await page.evaluate(() => MAP_DATA);
@@ -429,7 +433,7 @@ test('original social posts load on request and stop when their carousel advance
   await page.goto(origin+'/Champagne247/#looking4lift-youtube-launch-2026');
   const card=page.locator('#looking4lift-youtube-launch-2026');
   assert.equal(await card.locator('iframe').count(),0);
-  const player=card.locator('.social-player');
+  const player=card.locator('.social-player').filter({has:page.getByRole('button',{name:'Load YouTube post'})});
   await player.getByRole('button',{name:'Load YouTube post'}).scrollIntoViewIfNeeded();
   await player.getByRole('button',{name:'Load YouTube post'}).click();
   assert.equal(await player.locator('iframe').getAttribute('src'),'https://www.youtube-nocookie.com/embed/N8nrGqnhRsA');
