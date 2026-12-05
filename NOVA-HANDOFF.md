@@ -73,3 +73,11 @@ Within the NOVA • My Life project, “my website,” “my life,” and “my 
 | 2026-10-27 | Established GitHub-first delivery and explicit PC handoff | This file | Implement local sync when PC is ready |
 | 2026-10-27 | Recorded always-on PC / agent / workbench / robot architecture | This file | Implement and test local runtime |
 | 2026-10-27 | Established canonical handoff protocol | This file's creation commit | Keep current with future changes |
+
+## December 5, 2026 · Returned travel becomes experience
+
+Chris authorized public trip photos/video, hotel naming/linking and completed destination pins. Updated the existing Cancún and family Carnival Valor IDs to `done`; anniversary gratitude is also experienced. Archived the duplicate cruise-planning record while retaining its ID and link to the completed trip. Added `cancun-experienced-20261205` as a newly published recap linking the original trip, Family, Food & Travel, hotel and creator flow. Shared data feeds the homepage, category pages and Explore without separate copies.
+
+Five supplied personal photos and one optimized pool video are in `assets/map/moments/cancun-2026/`. Unlocated pier photo and other clips were not assigned invented venues. Hotel identity/address checked against https://www.barcelo.com/en-us/occidental-costa-cancun/ ; approximate venue coordinates sourced from https://mapcarta.com/W503283670 (not exact GPS). Existing city pin retained. No kiteboarding completion or sponsorship claimed. No social account tags/posts sent; website hotel links and hashtags only.
+
+Validation: six shared-content unit checks passed; evaluated the master plus supplement together and verified unique IDs, completion states and local media paths; `git diff --check` passed. Browser regression launch was blocked by the environment's missing Chromium binary; browser download returned HTTP 403. Browser suite must be verified by GitHub Actions after push.

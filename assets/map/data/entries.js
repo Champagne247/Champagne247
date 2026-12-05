@@ -4,7 +4,7 @@ window.MAP_DATA = {
     "name": "M.A.P. Master Life Data",
     "description": "Single source of truth for My Life, My Mission and My M.A.P.",
     "canonicalBase": "https://champagne247.github.io/Champagne247",
-    "updatedAt": "2026-12-01T09:00:00-05:00",
+    "updatedAt": "2026-12-05T10:30:00-06:00",
     "socialReview": {
       "reviewedAt": "2026-11-07",
       "retrievalWindow": "2019-01-01 through 2026-11-07",
@@ -93,15 +93,193 @@ window.MAP_DATA = {
     {
       "schemaVersion": "1.0.0",
       "type": "life-entry",
+      "authorId": "christopher-champagne",
+      "lifecycle": "published",
+      "visibility": "public",
+      "createdAt": "2026-12-05T10:30:00-06:00",
+      "updatedAt": "2026-12-05T10:30:00-06:00",
+      "eventAt": "2026-12-04T12:00:00-05:00",
+      "datetime": "2026-12-04T12:00:00-05:00",
+      "displayDate": "December 2026 · Cancún trip recap",
+      "locations": [
+        {
+          "label": "Cancún, Mexico · destination city",
+          "lat": 21.16,
+          "lng": -86.85,
+          "precision": "city",
+          "role": "destination",
+          "visibility": "public",
+          "verification": "approximate",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=21.16,-86.85"
+        },
+        {
+          "label": "Occidental Costa Cancún · All Inclusive · Playa Linda",
+          "role": "hotel",
+          "visibility": "public",
+          "precision": "approximate venue location",
+          "verification": "source-checked",
+          "address": "Boulevard Kukulcan, Km. 4.5, Cancún, Mexico",
+          "sourceUrl": "https://www.barcelo.com/en-us/occidental-costa-cancun/",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Occidental+Costa+Cancun+Boulevard+Kukulcan+Km+4.5",
+          "lat": 21.14507,
+          "lng": -86.78895,
+          "coordinateSourceUrl": "https://mapcarta.com/W503283670"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/beach-together.jpg",
+          "alt": "Chris and Kat enjoying the beach at Occidental Costa Cancún",
+          "caption": "Chris and Kat enjoying the beach at Occidental Costa Cancún",
+          "provenance": {
+            "kind": "own",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · personal trip photo"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/resort-meal.jpg",
+          "alt": "A meal at Occidental Costa Cancún",
+          "caption": "A meal at Occidental Costa Cancún",
+          "provenance": {
+            "kind": "own",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · personal trip photo"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/beachfront.jpg",
+          "alt": "Beachfront lounge area at Occidental Costa Cancún",
+          "caption": "Beachfront lounge area at Occidental Costa Cancún",
+          "provenance": {
+            "kind": "own",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · personal trip photo"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/together.jpg",
+          "alt": "Chris and Kat together during the getaway",
+          "caption": "Chris and Kat together during the getaway",
+          "provenance": {
+            "kind": "own",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · personal trip photo"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/travel-selfie.jpg",
+          "alt": "A smile from the Cancún travel journal",
+          "caption": "A smile from the Cancún travel journal",
+          "provenance": {
+            "kind": "own",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · personal trip photo"
+          }
+        },
+        {
+          "type": "video",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/pool-and-sea.mp4",
+          "poster": "/Champagne247/assets/map/moments/cancun-2026/pool-poster.jpg",
+          "caption": "Pool and Caribbean views at Occidental Costa Cancún · original trip footage",
+          "provenance": {
+            "kind": "own",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · personal trip video"
+          }
+        }
+      ],
+      "hashtags": [
+        "MyLife",
+        "MyMAP",
+        "OccidentalCostaCancun",
+        "Cancun",
+        "AllInclusive",
+        "Anniversary"
+      ],
+      "links": [
+        {
+          "label": "Full Cancún trip on the map",
+          "url": "/Champagne247/explore/?entry=kat-cancun-getaway-2026",
+          "kind": "project"
+        },
+        {
+          "label": "Start your own M.A.P.",
+          "url": "/Champagne247/create/",
+          "kind": "project"
+        },
+        {
+          "label": "Occidental Costa Cancún · Official resort",
+          "url": "https://www.barcelo.com/en-us/occidental-costa-cancun/",
+          "kind": "business",
+          "verification": "source-checked"
+        },
+        {
+          "label": "Follow Food & Travel",
+          "url": "/Champagne247/food-travel/",
+          "kind": "project"
+        },
+        {
+          "label": "Follow Family",
+          "url": "/Champagne247/family/",
+          "kind": "project"
+        },
+        {
+          "label": "View this activity on the map",
+          "url": "/Champagne247/explore/?entry=kat-cancun-getaway-2026"
+        },
+        {
+          "label": "Find Occidental Costa Cancún on Google Maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Occidental+Costa+Cancun+Boulevard+Kukulcan+Km+4.5",
+          "kind": "business",
+          "verification": "name/address lookup; map coordinates unverified"
+        }
+      ],
+      "distribution": {
+        "destinations": [
+          "map"
+        ],
+        "state": "published",
+        "published": {}
+      },
+      "platforms": [
+        "map"
+      ],
+      "id": "cancun-experienced-20261205",
+      "title": "From a pin on the map to a memory with Kat",
+      "story": "Cancún is no longer just a goal on our map. Kat and I are back from our tenth-anniversary getaway at Occidental Costa Cancún, with real photos, video and memories to share.\n\nBeach time, food, sunshine and time together. This is why we are building My Life • My Mission • My M.A.P.: turn the vision into an experience, capture it, and connect the story to the places and people behind it.\n\nExplore the photos, open the hotel link, and follow our journey—or start mapping your own.",
+      "status": "done",
+      "primaryCategory": "travel",
+      "categories": [
+        "travel",
+        "family"
+      ],
+      "datePrecision": "day",
+      "sources": [
+        {
+          "label": "Occidental Costa Cancún · official hotel and address",
+          "url": "https://www.barcelo.com/en-us/occidental-costa-cancun/",
+          "verifiedAt": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "type": "life-entry",
       "id": "anniversary-gratitude-full-circle-20261201",
       "authorId": "christopher-champagne",
       "title": "Ten years together. A life worth appreciating.",
       "story": "Celebrating our tenth wedding anniversary with Kat has brought so many childhood memories back. My grandmother gave us opportunities to travel, and my parents did so much for me. The older I get, the more I appreciate everything they gave me and the blessed life I’ve lived.\n\nEven breakfast became part of that realization: trying new flavors, enjoying them, and appreciating the moment together. Things I took for granted as a kid mean so much more now.\n\nI’m happy. I’m grateful. I finally feel like I’m really living. Full circle, bro.\n\nThis is what My Life • My Mission • My M.A.P. is for: documenting life as it happens, mapping where we want to go, and inviting others to follow the journey.",
-      "status": "now",
+      "status": "done",
       "lifecycle": "published",
       "visibility": "public",
       "createdAt": "2026-12-01T09:00:00-05:00",
-      "updatedAt": "2026-12-01T09:00:00-05:00",
+      "updatedAt": "2026-12-05T10:30:00-06:00",
       "eventAt": "2026-12-01T09:00:00-05:00",
       "datetime": "2026-12-01T09:00:00-05:00",
       "datePrecision": "day",
@@ -111,7 +289,31 @@ window.MAP_DATA = {
         "family",
         "travel"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "label": "Cancún, Mexico · destination city",
+          "lat": 21.16,
+          "lng": -86.85,
+          "precision": "city",
+          "role": "destination",
+          "visibility": "public",
+          "verification": "approximate",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=21.16,-86.85"
+        },
+        {
+          "label": "Occidental Costa Cancún · All Inclusive · Playa Linda",
+          "role": "hotel",
+          "visibility": "public",
+          "precision": "approximate venue location",
+          "verification": "source-checked",
+          "address": "Boulevard Kukulcan, Km. 4.5, Cancún, Mexico",
+          "sourceUrl": "https://www.barcelo.com/en-us/occidental-costa-cancun/",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Occidental+Costa+Cancun+Boulevard+Kukulcan+Km+4.5",
+          "lat": 21.14507,
+          "lng": -86.78895,
+          "coordinateSourceUrl": "https://mapcarta.com/W503283670"
+        }
+      ],
       "projects": [
         "My Life M.A.P."
       ],
@@ -177,7 +379,19 @@ window.MAP_DATA = {
         "MyMAP",
         "Grateful"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "Our Cancún experience and gallery",
+          "url": "/Champagne247/explore/?entry=kat-cancun-getaway-2026",
+          "kind": "project"
+        },
+        {
+          "label": "Occidental Costa Cancún · All Inclusive",
+          "url": "https://www.barcelo.com/en-us/occidental-costa-cancun/",
+          "kind": "business",
+          "verification": "source-checked"
+        }
+      ],
       "distribution": {
         "destinations": [
           "map"
@@ -901,10 +1115,10 @@ window.MAP_DATA = {
       "lifecycle": "published",
       "visibility": "public",
       "createdAt": "2026-10-27T08:29:00-05:00",
-      "updatedAt": "2026-10-29T14:15:00-05:00",
-      "eventAt": "2026-10-27T08:29:00-05:00",
-      "datetime": "2026-10-27T08:29:00-05:00",
-      "displayDate": "October 27, 2026",
+      "updatedAt": "2026-12-05T10:30:00-06:00",
+      "eventAt": "2026-11-23T12:00:00-06:00",
+      "datetime": "2026-11-23T12:00:00-06:00",
+      "displayDate": "November 2026 · Family cruise experienced",
       "locations": [
         {
           "label": "New Orleans, Louisiana · cruise departure city",
@@ -977,14 +1191,15 @@ window.MAP_DATA = {
         "map"
       ],
       "id": "family-holiday-cruise-2026",
-      "title": "Family • Holiday Cruise Ahead",
-      "story": "The family is looking forward to a Carnival Valor adventure out of New Orleans. New places, time together and another chapter in our Living Vision Board. Exact travel dates and personal itinerary details stay private.",
-      "status": "next",
+      "title": "Family • Carnival Valor Memories",
+      "story": "Our family Carnival Valor trip out of New Orleans is now an experience on the M.A.P. Another chapter of time together, travel and memories in our Living Vision Board.",
+      "status": "done",
       "primaryCategory": "family",
       "categories": [
         "family",
         "travel"
-      ]
+      ],
+      "datePrecision": "day"
     },
     {
       "schemaVersion": "1.0.0",
@@ -993,10 +1208,10 @@ window.MAP_DATA = {
       "lifecycle": "published",
       "visibility": "public",
       "createdAt": "2026-10-27T08:29:00-05:00",
-      "updatedAt": "2026-10-29T14:15:00-05:00",
-      "eventAt": "2026-10-27T08:29:00-05:00",
-      "datetime": "2026-10-27T08:29:00-05:00",
-      "displayDate": "October 27, 2026",
+      "updatedAt": "2026-12-05T10:30:00-06:00",
+      "eventAt": "2026-12-04T12:00:00-05:00",
+      "datetime": "2026-12-04T12:00:00-05:00",
+      "displayDate": "December 2026 · Back home from Cancún",
       "locations": [
         {
           "label": "Cancún, Mexico · destination city",
@@ -1007,27 +1222,96 @@ window.MAP_DATA = {
           "visibility": "public",
           "verification": "approximate",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=21.16,-86.85"
+        },
+        {
+          "label": "Occidental Costa Cancún · All Inclusive · Playa Linda",
+          "role": "hotel",
+          "visibility": "public",
+          "precision": "approximate venue location",
+          "verification": "source-checked",
+          "address": "Boulevard Kukulcan, Km. 4.5, Cancún, Mexico",
+          "sourceUrl": "https://www.barcelo.com/en-us/occidental-costa-cancun/",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Occidental+Costa+Cancun+Boulevard+Kukulcan+Km+4.5",
+          "lat": 21.14507,
+          "lng": -86.78895,
+          "coordinateSourceUrl": "https://mapcarta.com/W503283670"
         }
       ],
       "media": [
         {
           "type": "image",
-          "url": "https://static.barcelo.com/content/dam/bhg/master/es/hoteles/mexico/cancun/occidental-costa-cancun/main-photos/hotel/OCCAN_BEA_016.jpg",
-          "alt": "Aerial view of Occidental Costa Cancun, its pool and the bay",
-          "caption": "Occidental Costa Cancún · official resort photo, not a personal trip photo.",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/beach-together.jpg",
+          "alt": "Chris and Kat enjoying the beach at Occidental Costa Cancún",
+          "caption": "Chris and Kat enjoying the beach at Occidental Costa Cancún",
           "provenance": {
-            "kind": "official",
+            "kind": "own",
             "actualSubject": true,
-            "credit": "Barceló Hotel Group / Occidental Costa Cancún",
-            "sourceUrl": "https://www.barcelo.com/en-us/occidental-costa-cancun/"
+            "credit": "Christopher Champagne · personal trip photo"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/resort-meal.jpg",
+          "alt": "A meal at Occidental Costa Cancún",
+          "caption": "A meal at Occidental Costa Cancún",
+          "provenance": {
+            "kind": "own",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · personal trip photo"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/beachfront.jpg",
+          "alt": "Beachfront lounge area at Occidental Costa Cancún",
+          "caption": "Beachfront lounge area at Occidental Costa Cancún",
+          "provenance": {
+            "kind": "own",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · personal trip photo"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/together.jpg",
+          "alt": "Chris and Kat together during the getaway",
+          "caption": "Chris and Kat together during the getaway",
+          "provenance": {
+            "kind": "own",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · personal trip photo"
+          }
+        },
+        {
+          "type": "image",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/travel-selfie.jpg",
+          "alt": "A smile from the Cancún travel journal",
+          "caption": "A smile from the Cancún travel journal",
+          "provenance": {
+            "kind": "own",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · personal trip photo"
+          }
+        },
+        {
+          "type": "video",
+          "url": "/Champagne247/assets/map/moments/cancun-2026/pool-and-sea.mp4",
+          "poster": "/Champagne247/assets/map/moments/cancun-2026/pool-poster.jpg",
+          "caption": "Pool and Caribbean views at Occidental Costa Cancún · original trip footage",
+          "provenance": {
+            "kind": "own",
+            "actualSubject": true,
+            "credit": "Christopher Champagne · personal trip video"
           }
         }
       ],
       "hashtags": [
         "MyLife",
         "MyMAP",
-        "Family",
-        "Travel"
+        "OccidentalCostaCancun",
+        "Cancun",
+        "AllInclusive",
+        "Anniversary"
       ],
       "links": [
         {
@@ -1066,6 +1350,12 @@ window.MAP_DATA = {
         {
           "label": "View this activity on the map",
           "url": "/Champagne247/explore/?entry=kat-cancun-getaway-2026"
+        },
+        {
+          "label": "Find Occidental Costa Cancún on Google Maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Occidental+Costa+Cancun+Boulevard+Kukulcan+Km+4.5",
+          "kind": "business",
+          "verification": "name/address lookup; map coordinates unverified"
         }
       ],
       "distribution": {
@@ -1079,13 +1369,21 @@ window.MAP_DATA = {
         "map"
       ],
       "id": "kat-cancun-getaway-2026",
-      "title": "Kat & Me • A Cancun Adventure Ahead",
-      "story": "Kat and I have an upcoming getaway to Cancun, Mexico, with time to explore, reconnect and experience something new together. I'm especially excited to try kiteboarding for the first time, building on my background in surfing, wakeboarding and freeflight. Our destination is Occidental Costa Cancún, an all-inclusive beachfront resort. Exact travel dates and booking details stay private.\n\nPlan your own getaway: view this resort on Expedia or search Cancun flight + hotel packages, then choose your departure airport, dates and preferred resort. Package availability and pricing depend on your selections.",
-      "status": "next",
+      "title": "Kat & Me • Occidental Costa Cancún, Experienced",
+      "story": "Back home with another goal turned into an experience. Kat and I celebrated ten years together in Cancún, staying at Occidental Costa Cancún, the all-inclusive resort on Playa Linda. Beach time, meals together and those little moments are now part of our Living Vision Board.\n\nThese are our own photos and video from the trip. Explore the hotel, open the map, and follow the connected Family and Food & Travel stories. See it, believe it, achieve it.",
+      "status": "done",
       "primaryCategory": "travel",
       "categories": [
         "travel",
         "family"
+      ],
+      "datePrecision": "day",
+      "sources": [
+        {
+          "label": "Occidental Costa Cancún · official hotel and address",
+          "url": "https://www.barcelo.com/en-us/occidental-costa-cancun/",
+          "verifiedAt": "2026-12-05"
+        }
       ]
     },
     {
@@ -1169,13 +1467,13 @@ window.MAP_DATA = {
       "type": "life-entry",
       "id": "family-cruise-planning-2026",
       "authorId": "christopher-champagne",
-      "title": "Family Vacation • Cruise Plans",
-      "story": "A family cruise is coming up. Looking forward to making new memories and sharing the adventure after everyone returns.",
-      "status": "next",
-      "lifecycle": "published",
+      "title": "Family Vacation • Cruise Plan Completed",
+      "story": "This plan became our November family Carnival Valor experience. Follow the completed trip story for the current chapter.",
+      "status": "done",
+      "lifecycle": "archived",
       "visibility": "public",
       "createdAt": "2026-10-26T12:00:00-05:00",
-      "updatedAt": "2026-10-29T14:15:00-05:00",
+      "updatedAt": "2026-12-05T10:30:00-06:00",
       "eventAt": "2026-10-26T12:00:00-05:00",
       "datetime": "2026-10-26T12:00:00-05:00",
       "displayDate": "2026-10-26",
@@ -1216,6 +1514,11 @@ window.MAP_DATA = {
         "MyMAP"
       ],
       "links": [
+        {
+          "label": "See the completed family cruise experience",
+          "url": "/Champagne247/explore/?entry=family-holiday-cruise-2026",
+          "kind": "project"
+        },
         {
           "label": "Explore Carnival Valor",
           "url": "https://www.carnival.com/cruise-ships/carnival-valor",
