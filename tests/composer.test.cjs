@@ -433,7 +433,7 @@ test('original social posts load on request and stop when their carousel advance
   await page.goto(origin+'/Champagne247/#looking4lift-youtube-launch-2026');
   const card=page.locator('#looking4lift-youtube-launch-2026');
   assert.equal(await card.locator('iframe').count(),0);
-  const player=card.locator('.social-player').filter({has:page.getByRole('button',{name:'Load YouTube post'})});
+  const player=card.locator('.social-player').filter({has:page.getByRole('link',{name:'Open original on YouTube ↗'})});
   await player.getByRole('button',{name:'Load YouTube post'}).scrollIntoViewIfNeeded();
   await player.getByRole('button',{name:'Load YouTube post'}).click();
   assert.equal(await player.locator('iframe').getAttribute('src'),'https://www.youtube-nocookie.com/embed/N8nrGqnhRsA');
